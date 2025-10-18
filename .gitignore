@@ -1,0 +1,33 @@
+touch .gitignore
+```
+
+Add this content:
+```
+# Environment variables
+.env
+
+# Data files (don't commit personal data!)
+expenses.json
+settings.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environment
+myenv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
